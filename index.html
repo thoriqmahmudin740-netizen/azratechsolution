@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AZRATECH SOLUTIONS - solusi teknologi, layanan komputer, jaringan, dan pembuatan website.">
+  <meta name="theme-color" content="#07152d">
+  <title>AZRATECH SOLUTIONS | Solusi Teknologi Anda</title>
+  <style>
+    :root{--navy:#07152d;--blue:#1769e8;--cyan:#21c6d7;--ink:#14233b;--muted:#62718a;--bg:#f5f8fc;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+    a{text-decoration:none;color:inherit}.wrap{width:min(1140px,92%);margin:auto}
+    header{background:rgba(7,21,45,.96);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 8px 28px #07152d22}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.7px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--cyan),var(--blue));display:grid;place-items:center;font-weight:900;font-size:18px;color:#fff;box-shadow:0 7px 20px #1769e855}
+    .brand small{display:block;font-size:10px;letter-spacing:2.2px;color:#9fb6d7;font-weight:600}.links{display:flex;gap:26px;align-items:center;font-size:14px;color:#dce7f8}.links a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:12px;background:linear-gradient(120deg,var(--blue),#268ce8);color:#fff;font-weight:750;font-size:14px;box-shadow:0 10px 25px #1769e833;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn.outline{background:transparent;border:1px solid #ffffff55;box-shadow:none}
+    .hero{background:radial-gradient(circle at 80% 25%,#1769e866,transparent 30%),linear-gradient(130deg,#07152d 0%,#0d2850 65%,#0b4164 100%);color:#fff;padding:94px 0 105px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:#85e9f0;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.eyebrow:before{content:"";width:25px;height:2px;background:var(--cyan)}
+    h1{font-size:clamp(38px,5.5vw,66px);line-height:1.08;letter-spacing:-2px;margin:18px 0}.hero h1 span{background:linear-gradient(90deg,#4bd8e2,#70a9ff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:#c1d0e5;max-width:610px;font-size:17px;margin:0 0 28px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+    .visual{min-height:330px;position:relative;display:grid;place-items:center}.orb{width:270px;height:270px;border-radius:50%;background:linear-gradient(145deg,#24c9d9,#1769e8 65%,#142b57);box-shadow:0 0 0 22px #ffffff09,0 0 0 48px #ffffff06,0 30px 80px #0006;display:grid;place-items:center;font-size:82px;font-weight:900;color:#fff}.float-card{position:absolute;background:#fff;color:var(--ink);padding:15px 18px;border-radius:15px;box-shadow:0 15px 40px #0004;font-size:13px;font-weight:800}.float-card small{display:block;color:var(--muted);font-weight:500}.fc1{top:35px;right:0}.fc2{bottom:28px;left:0}
+    section{padding:78px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.kicker{font-size:12px;color:var(--blue);font-weight:850;letter-spacing:2px;text-transform:uppercase}.section-head h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:10px 0;color:var(--navy);letter-spacing:-1px}.section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:#fff;border:1px solid #e7edf5;padding:27px;border-radius:18px;box-shadow:0 8px 28px #122b4d08;transition:.2s}.service:hover{transform:translateY(-5px);box-shadow:0 18px 38px #122b4d12}.ico{width:48px;height:48px;border-radius:14px;background:#eaf3ff;color:var(--blue);display:grid;place-items:center;font-size:23px}.service h3{margin:18px 0 8px;font-size:18px;color:var(--navy)}.service p{margin:0;color:var(--muted);font-size:14px}
+    .about{background:#fff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{background:linear-gradient(145deg,#0b2144,#12618a);padding:38px;border-radius:24px;color:#fff;min-height:290px;display:flex;flex-direction:column;justify-content:space-between}.about-panel strong{font-size:32px;line-height:1.2}.about-panel p{color:#c6d9ee}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.tick{font-size:14px;color:#31415a}.tick b{color:var(--blue);margin-right:8px}
+    .why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.why article{padding:24px;border-radius:16px;background:#fff;border:1px solid #e8eef5}.why h3{margin:8px 0;color:var(--navy)}.why p{font-size:14px;color:var(--muted);margin:0}
+    .cta{background:linear-gradient(120deg,#0a1d3b,#0e4d78);color:#fff;text-align:center;padding:65px 25px;border-radius:26px}.cta h2{font-size:clamp(28px,4vw,40px);margin:0 0 10px}.cta p{color:#c8d8e9;margin:0 auto 24px;max-width:650px}
+    footer{background:#061126;color:#b9c8dc;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:25px;align-items:center;flex-wrap:wrap}.foot strong{color:#fff}.foot small{color:#8398b6}
+    .wa{position:fixed;right:22px;bottom:22px;z-index:20;width:58px;height:58px;border-radius:50%;background:#20bd68;color:#fff;display:grid;place-items:center;font-size:26px;box-shadow:0 10px 28px #092b2866}
+    @media(max-width:800px){.links{display:none}.hero{padding:70px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.visual{min-height:280px}.orb{width:210px;height:210px;font-size:65px}.services,.why{grid-template-columns:1fr 1fr}.fc1{right:2%}}
+    @media(max-width:540px){section{padding:58px 0}.services,.why{grid-template-columns:1fr}.hero p{font-size:15px}.hero-actions .btn{width:100%}.about-panel{padding:27px}.ticks{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span class="logo">AZ</span><span>AZRATECH<small>SOLUTIONS</small></span></a>
+  <nav class="links"><a href="#beranda">Beranda</a><a href="#layanan">Layanan</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a></nav>
+  <a class="btn" href="https://wa.me/6289526428562?text=Halo%20AZRATECH%20SOLUTIONS%2C%20saya%20ingin%20konsultasi.">Konsultasi Gratis ↗</a>
+</div></header>
+<main>
+<section class="hero" id="beranda"><div class="wrap hero-grid">
+  <div><div class="eyebrow">Technology • Service • Solution</div><h1>Solusi Teknologi<br>untuk Bisnis <span>Lebih Maju.</span></h1>
+  <p>AZRATECH SOLUTIONS membantu kebutuhan teknologi Anda melalui layanan komputer, jaringan, dukungan teknis, dan pembuatan website yang praktis serta profesional.</p>
+  <div class="hero-actions"><a class="btn" href="#layanan">Jelajahi Layanan →</a><a class="btn outline" href="https://wa.me/6289526428562?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20AZRATECH.">Hubungi Kami</a></div></div>
+  <div class="visual"><div class="orb">AZ</div><div class="float-card fc1">✦ Solusi Terintegrasi<small>Teknologi untuk kebutuhan Anda</small></div><div class="float-card fc2">⌘ Layanan Profesional<small>Responsif • Praktis • Terpercaya</small></div></div>
+</div></section>
+<section id="layanan"><div class="wrap"><div class="section-head"><div class="kicker">Apa yang kami kerjakan</div><h2>Layanan AZRATECH SOLUTIONS</h2><p>Dukungan teknologi untuk membantu aktivitas pribadi, pendidikan, maupun operasional bisnis.</p></div>
+  <div class="services">
+    <article class="service"><div class="ico">💻</div><h3>Komputer & Laptop</h3><p>Pemeriksaan, perawatan, instalasi perangkat lunak, dan bantuan troubleshooting komputer atau laptop.</p></article>
+    <article class="service"><div class="ico">🌐</div><h3>Jaringan & Internet</h3><p>Bantuan instalasi dan pengaturan jaringan lokal, Wi-Fi, serta konektivitas perangkat.</p></article>
+    <article class="service"><div class="ico">🖥️</div><h3>Pembuatan Website</h3><p>Website profil usaha, sekolah, organisasi, dan halaman informasi yang responsif.</p></article>
+    <article class="service"><div class="ico">🛠️</div><h3>Dukungan Teknisi</h3><p>Konsultasi kebutuhan teknis dan pendampingan pemecahan masalah perangkat.</p></article>
+    <article class="service"><div class="ico">🔐</div><h3>Keamanan Digital</h3><p>Saran praktik keamanan dasar, pengelolaan akun, dan perlindungan data digital.</p></article>
+    <article class="service"><div class="ico">📱</div><h3>Konsultasi IT</h3><p>Diskusikan kebutuhan teknologi dan pilihan solusi yang sesuai dengan kebutuhan Anda.</p></article>
+  </div>
+</div></section>
+<section class="about" id="tentang"><div class="wrap about-grid">
+  <div><div class="kicker">Tentang kami</div><h2 style="font-size:clamp(28px,4vw,40px);line-height:1.15;color:var(--navy);letter-spacing:-1px">Teknologi yang tepat, membuat pekerjaan lebih mudah.</h2><p style="color:var(--muted)">AZRATECH SOLUTIONS hadir sebagai mitra untuk membantu individu, lembaga, dan bisnis memanfaatkan teknologi secara lebih efektif. Kami mengutamakan komunikasi yang jelas, solusi sesuai kebutuhan, dan layanan yang mudah dijangkau.</p><div class="ticks"><div class="tick"><b>✓</b> Konsultasi kebutuhan</div><div class="tick"><b>✓</b> Solusi sesuai prioritas</div><div class="tick"><b>✓</b> Komunikasi transparan</div><div class="tick"><b>✓</b> Dukungan teknis</div></div></div>
+  <div class="about-panel"><div><div class="eyebrow">Partner teknologi Anda</div><strong>Make Technology Work for You.</strong><p>Kami membantu Anda memilih langkah teknologi yang tepat, sederhana, dan bermanfaat.</p></div><div style="font-size:13px;color:#a9c7e6">AZRATECH SOLUTIONS · Surabaya, Indonesia</div></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="kicker">Mengapa AZRATECH</div><h2>Mudah dihubungi. Fokus pada solusi.</h2><p>Mulai dari konsultasi sederhana hingga kebutuhan teknis yang lebih spesifik.</p></div><div class="why">
+  <article><div class="ico">🎯</div><h3>Sesuai Kebutuhan</h3><p>Rekomendasi solusi disesuaikan dengan kebutuhan dan prioritas Anda.</p></article>
+  <article><div class="ico">🤝</div><h3>Komunikatif</h3><p>Diskusi dan penjelasan dibuat jelas agar Anda memahami prosesnya.</p></article>
+  <article><div class="ico">⚡</div><h3>Praktis</h3><p>Berorientasi pada solusi yang efektif dan mudah diterapkan.</p></article>
+</div></div></section>
+<section id="kontak"><div class="wrap"><div class="cta"><div class="eyebrow" style="justify-content:center">Mari mulai berdiskusi</div><h2>Ada kebutuhan teknologi?</h2><p>Ceritakan kebutuhan Anda kepada kami. Hubungi AZRATECH SOLUTIONS melalui WhatsApp untuk konsultasi awal.</p><a class="btn" href="https://wa.me/6289526428562?text=Halo%20AZRATECH%20SOLUTIONS%2C%20saya%20ingin%20konsultasi%20layanan.">Chat WhatsApp ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>AZRATECH SOLUTIONS</strong><br><small>Solusi teknologi untuk kebutuhan Anda.</small></div><div>WhatsApp: 0895-2642-8562<br><small>© <span id="year"></span> AZRATECH SOLUTIONS. All rights reserved.</small></div></div></footer>
+<a class="wa" aria-label="Chat WhatsApp" href="https://wa.me/6289526428562?text=Halo%20AZRATECH%20SOLUTIONS">◉</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
