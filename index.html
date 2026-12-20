@@ -31,6 +31,21 @@
     .wa-float{position:fixed;right:20px;bottom:20px;z-index:30;background:#13b968;color:#fff;border-radius:50px;padding:13px 17px;font-size:13px;font-weight:850;box-shadow:0 9px 25px #0003}
     @media(max-width:850px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;padding:18px 22px;background:#07152f;flex-direction:column;align-items:stretch;gap:15px;border-top:1px solid #244267}.navlinks.open{display:flex}.navlinks .nav-cta{text-align:center}.menu{display:block}.hero-grid{grid-template-columns:1fr;gap:28px}.hero{padding:65px 0}.hero-visual{min-height:260px}.logo-frame{max-width:360px}.orbit{width:280px;height:280px}.cards{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr;gap:35px}.about-art{min-height:290px}.steps{grid-template-columns:1fr}.contact-box{padding:32px;align-items:flex-start;flex-direction:column}}
     @media(max-width:560px){.container{width:min(100% - 32px,1160px)}.topbar .container{justify-content:center}.brand img{width:60px;height:45px}.brand span{font-size:16px}.hero{padding:55px 0 48px}h1{letter-spacing:-1.3px}.hero p{font-size:14px}.hero-visual{min-height:220px}.logo-frame{max-width:290px;padding:14px}.orbit{width:220px;height:220px}.trust-grid{grid-template-columns:1fr;padding:15px 0;gap:10px}.trust-item{justify-content:flex-start}.trust-item:not(:first-child){display:none}section{padding:62px 0}.cards{grid-template-columns:1fr}.card{padding:22px}.checks{grid-template-columns:1fr}.contact-box{padding:27px 22px}.footer-main{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}.wa-float{right:12px;bottom:12px;padding:11px 14px}}
+  
+    /* Welcome ticker + Jakarta clock */
+    .welcome-strip{background:linear-gradient(100deg,#07366b,#07508b 58%,#08254c);color:#fff;border-bottom:1px solid #25c9f055;overflow:hidden}
+    .welcome-inner{width:min(1160px,calc(100% - 42px));min-height:58px;margin:auto;display:flex;align-items:center;gap:22px}
+    .welcome-marquee{min-width:0;flex:1;overflow:hidden;white-space:nowrap;position:relative}
+    .welcome-track{display:flex;width:max-content;align-items:center;animation:azratech-marquee 22s linear infinite}
+    .welcome-track span{display:inline-flex;align-items:center;padding-right:64px;font-size:13px;font-weight:900;letter-spacing:2px;color:#eafaff;text-shadow:0 0 16px #28d8ff55}
+    .welcome-track span:before{content:"✦";color:#45e4ff;margin-right:15px}
+    @keyframes azratech-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    .welcome-clock{flex:0 0 auto;min-width:245px;padding:7px 13px;border:1px solid #6bdfff55;border-radius:10px;background:#041a39aa;text-align:right;box-shadow:inset 0 0 18px #1caeea12}
+    .welcome-time{display:block;color:#70eaff;font-size:17px;font-weight:900;line-height:1.25;font-variant-numeric:tabular-nums;letter-spacing:1px}
+    .welcome-date{display:block;color:#e5f3ff;font-size:11px;font-weight:650;line-height:1.4;text-transform:capitalize}
+    @media(prefers-reduced-motion:reduce){.welcome-track{animation:none}}
+    @media(max-width:600px){.welcome-inner{width:calc(100% - 28px);min-height:unset;padding:9px 0;gap:10px;flex-direction:column;align-items:stretch}.welcome-marquee{width:100%;padding:4px 0}.welcome-track span{font-size:11px;letter-spacing:1.4px;padding-right:42px}.welcome-clock{min-width:0;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;padding:7px 10px}.welcome-time{font-size:15px}.welcome-date{font-size:10px;text-align:right}}
+
   </style>
 </head>
 <body>
@@ -40,6 +55,22 @@
     <button class="menu" aria-label="Buka menu" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
     <div class="navlinks"><a href="#home">Beranda</a><a href="#layanan">Layanan</a><a href="#tentang">Tentang Kami</a><a href="#proses">Alur Kerja</a><a class="nav-cta" href="#kontak">Hubungi Kami ↗</a></div>
   </nav></header>
+
+  <div class="welcome-strip" role="region" aria-label="Pesan selamat datang dan waktu Indonesia Barat">
+    <div class="welcome-inner">
+      <div class="welcome-marquee" aria-label="Welcome to AZRATECH Solution">
+        <div class="welcome-track">
+          <span>WELCOME TO AZRATECH SOLUTION</span>
+          <span aria-hidden="true">WELCOME TO AZRATECH SOLUTION</span>
+        </div>
+      </div>
+      <div class="welcome-clock" aria-live="off">
+        <span class="welcome-time" id="azratech-time">--:--:-- WIB</span>
+        <span class="welcome-date" id="azratech-date">Memuat tanggal...</span>
+      </div>
+    </div>
+  </div>
+
   <main>
     <section class="hero" id="home"><div class="container hero-grid">
       <div><span class="eyebrow">Smart technology. Safer tomorrow.</span><h1>Teknologi Tepat,<br><span class="gradient">Keamanan Lebih Kuat.</span></h1>
@@ -66,5 +97,18 @@
   </main>
   <footer><div class="container"><div class="footer-main"><div class="footer-brand"><img src="assets/azratech-logo.webp" alt="Logo AZRATECH"><div><strong>AZRATECH</strong><small>TECHNOLOGY &amp; SECURITY SYSTEM</small></div></div><div class="footer-links"><a href="#layanan">Layanan</a><a href="#tentang">Tentang Kami</a><a href="#kontak">Kontak</a></div></div><div class="copyright"><span>© <span id="year"></span> AZRATECH. Hak cipta dilindungi.</span><span>Technology • Security • Support</span></div></div></footer>
   <a class="wa-float" href="https://wa.me/6289526428562?text=Halo%20AZRATECH" target="_blank" rel="noopener" aria-label="Chat AZRATECH via WhatsApp">☏ WhatsApp</a>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));</script>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));
+    function updateAzratechClock(){
+      const now = new Date();
+      const time = new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).format(now);
+      let date = new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Jakarta',weekday:'long',day:'2-digit',month:'long',year:'numeric'}).format(now);
+      date = date.charAt(0).toLocaleUpperCase('id-ID') + date.slice(1);
+      document.getElementById('azratech-time').textContent = time + ' WIB';
+      document.getElementById('azratech-date').textContent = date;
+    }
+    updateAzratechClock();
+    setInterval(updateAzratechClock,1000);
+  </script>
 </body></html>
