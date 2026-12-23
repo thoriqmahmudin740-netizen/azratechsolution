@@ -739,4 +739,65 @@
     updateAzratechClock();
     setInterval(updateAzratechClock,1000);
   </script>
+    <style>
+#testimoni .az-carousel-window {
+  width: 100%;
+  overflow: hidden;
+}
+
+#testimoni .az-carousel-track {
+  display: flex;
+  width: 400%;
+  animation: azTestimoniGeser 20s linear infinite !important;
+}
+
+#testimoni .az-slide {
+  flex: 0 0 25%;
+  width: 25%;
+  box-sizing: border-box;
+}
+
+@keyframes azTestimoniGeser {
+  0%, 20% {
+    transform: translateX(0);
+  }
+
+  25%, 45% {
+    transform: translateX(-25%);
+  }
+
+  50%, 70% {
+    transform: translateX(-50%);
+  }
+
+  75%, 95% {
+    transform: translateX(-75%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+#testimoni .az-carousel-window:hover .az-carousel-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #testimoni .az-carousel-track {
+    animation: none !important;
+    width: 100%;
+    flex-direction: column;
+  }
+
+  #testimoni .az-slide {
+    width: 100%;
+    flex: auto;
+  }
+
+  #testimoni .az-slide[aria-hidden="true"] {
+    display: none;
+  }
+}
+    </style>
 </body></html>
