@@ -800,4 +800,74 @@
   }
 }
     </style>
+    <!-- PERBAIKAN ANIMASI TESTIMONI AZRATECH -->
+<style>
+#testimoni .az-carousel-window {
+  overflow: hidden;
+  width: 100%;
+}
+
+#testimoni .az-carousel-track {
+  display: flex;
+  width: 400%;
+  animation: azGeserBaru 16s linear infinite !important;
+  animation-play-state: running !important;
+  will-change: transform;
+}
+
+#testimoni .az-slide {
+  flex: 0 0 25%;
+  width: 25%;
+  display: flex;
+  box-sizing: border-box;
+}
+
+#testimoni .az-review-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#testimoni .az-review-line {
+  margin: auto auto 15px;
+}
+
+@keyframes azGeserBaru {
+  0%, 40% {
+    transform: translateX(0);
+  }
+
+  50%, 90% {
+    transform: translateX(-25%);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 600px) {
+  #testimoni .az-slide {
+    padding: 0 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #testimoni .az-carousel-track {
+    animation: none !important;
+    width: 100%;
+    flex-direction: column;
+  }
+
+  #testimoni .az-slide {
+    width: 100%;
+    flex: auto;
+  }
+
+  #testimoni .az-slide[aria-hidden="true"] {
+    display: none;
+  }
+}
+  </style>
 </body></html>
