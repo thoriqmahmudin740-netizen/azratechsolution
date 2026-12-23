@@ -105,11 +105,11 @@
   </main>
     
 <!-- AZRATECH CUSTOMER TESTIMONIAL -->
-<section class="az-testimonial" id="testimoni">
-  <div class="az-testimonial-container">
+<section class="az-reviews" id="testimoni">
+  <div class="az-reviews-inner">
 
-    <div class="az-testimonial-heading">
-      <span class="az-label">CUSTOMER TESTIMONIAL</span>
+    <div class="az-reviews-heading">
+      <span>CUSTOMER TESTIMONIAL</span>
       <h2>Apa Kata Mereka?</h2>
       <p>
         Kepuasan pelanggan adalah bukti komitmen kami
@@ -117,42 +117,91 @@
       </p>
     </div>
 
-    <div class="az-review-card">
+    <div class="az-reviews-window">
+      <div class="az-reviews-track">
 
-      <div class="az-customer-logo">
-        <img
-          src="Header.png"
-          alt="Logo SD Muhammadiyah 7 Surabaya"
-          loading="lazy">
+        <!-- TESTIMONI 1 -->
+        <article class="az-reviews-slide">
+          <div class="az-reviews-card">
+            <img class="az-reviews-logo"
+              src="Header.png"
+              alt="Logo SD Muhammadiyah 7 Surabaya">
+
+            <div class="az-reviews-stars"
+              aria-label="5 dari 5 bintang">★★★★★</div>
+
+            <blockquote>
+              Terima kasih AZRATECH SOLUTION,
+              Instalasi CCTV dan Wifinya bagus,
+              rapi dan cepat. Biaya terjangkau.
+              Kasih diskon lagi ya 😂
+            </blockquote>
+
+            <div class="az-reviews-line"></div>
+            <h3>Ust. Achmad Zainuri Arif, M.Pd.</h3>
+            <p>Kepala SD Muhammadiyah 7 Surabaya</p>
+            <span class="az-reviews-badge">
+              ✓ Customer AZRATECH SOLUTION
+            </span>
+          </div>
+        </article>
+
+        <!-- TESTIMONI 2 -->
+        <article class="az-reviews-slide">
+          <div class="az-reviews-card">
+            <img class="az-reviews-logo"
+              src="Screenshot_20261223-170521_Chrome.jpg"
+              alt="Logo SD Muhammadiyah 17 Surabaya">
+
+            <div class="az-reviews-stars"
+              aria-label="5 dari 5 bintang">★★★★★</div>
+
+            <blockquote>
+              Alhamdulillah, saya selaku Kepala
+              SD Muhammadiyah 17 Surabaya sangat puas
+              dengan pelayanan dari AZRATECH SOLUTION.
+              Kalau ada masalah selalu siap untuk
+              memperbaiki. Sukses selalu
+              AZRATECH SOLUTION.
+            </blockquote>
+
+            <div class="az-reviews-line"></div>
+            <h3>Ust. A. Munhamir, M.Pd.</h3>
+            <p>Kepala SD Muhammadiyah 17 Surabaya</p>
+            <span class="az-reviews-badge">
+              ✓ Customer AZRATECH SOLUTION
+            </span>
+          </div>
+        </article>
+
+        <!-- DUPLIKAT 1: agar loop tidak terputus -->
+        <article class="az-reviews-slide" aria-hidden="true">
+          <div class="az-reviews-card">
+            <img class="az-reviews-logo"
+              src="Header.png" alt="">
+
+            <div class="az-reviews-stars">★★★★★</div>
+
+            <blockquote>
+              Terima kasih AZRATECH SOLUTION,
+              Instalasi CCTV dan Wifinya bagus,
+              rapi dan cepat. Biaya terjangkau.
+              Kasih diskon lagi ya 😂
+            </blockquote>
+
+            <div class="az-reviews-line"></div>
+            <h3>Ust. Achmad Zainuri Arif, M.Pd.</h3>
+            <p>Kepala SD Muhammadiyah 7 Surabaya</p>
+            <span class="az-reviews-badge">
+              ✓ Customer AZRATECH SOLUTION
+            </span>
+          </div>
+        </article>
+
       </div>
-
-      <div class="az-stars" aria-label="5 dari 5 bintang">
-        ★★★★★
-      </div>
-
-      <div class="az-quote-icon">“</div>
-
-      <blockquote>
-        Terima kasih AZRATECH SOLUTION,
-        Instalasi CCTV dan Wifinya bagus,
-        rapi dan cepat. Biaya terjangkau.
-        Kasih diskon lagi ya 😂
-      </blockquote>
-
-      <div class="az-review-line"></div>
-
-      <h3>Ust. Achmad Zainuri Arif, M.Pd.</h3>
-      <p class="az-customer-position">
-        Kepala SD Muhammadiyah 7 Surabaya
-      </p>
-
-      <div class="az-verified">
-        <span>✓</span> Customer AZRATECH SOLUTION
-      </div>
-
     </div>
 
-    <div class="az-bottom-text">
+    <div class="az-reviews-bottom">
       <strong>Kepercayaan Anda, Prioritas Kami.</strong>
       <p>
         Terima kasih telah mempercayakan kebutuhan
@@ -164,561 +213,177 @@
 </section>
 
 <style>
-.az-testimonial {
-  padding: 75px 20px;
-  background: linear-gradient(
-    180deg, #f4f9ff, #ffffff
-  );
-  font-family: Arial, sans-serif;
-}
-
-.az-testimonial-container {
-  max-width: 850px;
-  margin: auto;
-}
-
-.az-testimonial-heading {
-  text-align: center;
-  margin-bottom: 35px;
-}
-
-.az-label {
-  color: #0789df;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 3px;
-}
-
-.az-testimonial-heading h2 {
-  color: #082653;
-  font-size: 34px;
-  margin: 12px 0;
-}
-
-.az-testimonial-heading p {
-  color: #64748b;
-  line-height: 1.7;
-}
-
-.az-review-card {
-  background: #ffffff;
-  border: 1px solid #e1ebf5;
-  border-top: 4px solid #0789df;
-  border-radius: 18px;
-  padding: 35px 30px;
-  text-align: center;
-  box-shadow: 0 12px 35px rgba(0,40,90,.09);
-  transition: transform .3s, box-shadow .3s;
-}
-
-.az-review-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 18px 40px rgba(0,40,90,.14);
-}
-
-.az-customer-logo {
-  margin: 0 auto 18px;
-  max-width: 310px;
-}
-
-.az-customer-logo img {
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
-.az-stars {
-  color: #f5b400;
-  font-size: 25px;
-  letter-spacing: 5px;
-  margin: 10px 0;
-}
-
-.az-quote-icon {
-  color: #0789df;
-  font-family: Georgia, serif;
-  font-size: 65px;
-  height: 55px;
-}
-
-.az-review-card blockquote {
-  max-width: 650px;
-  margin: 10px auto 22px;
-  color: #24364b;
-  font-size: 19px;
-  line-height: 1.8;
-  font-style: italic;
-}
-
-.az-review-line {
-  width: 65px;
-
-<!-- AZRATECH CUSTOMER TESTIMONIAL CAROUSEL -->
-<section class="az-testimonial" id="testimoni">
-
-  <div class="az-testimonial-container">
-
-    <div class="az-testimonial-heading">
-      <span class="az-label">CUSTOMER TESTIMONIAL</span>
-
-      <h2>Apa Kata Mereka?</h2>
-
-      <p>
-        Kepuasan pelanggan adalah bukti komitmen kami
-        dalam memberikan solusi teknologi terbaik.
-      </p>
-    </div>
-
-    <div class="az-carousel-window">
-
-      <div class="az-carousel-track">
-
-        <!-- TESTIMONI 1 : SD MUHAMMADIYAH 7 -->
-        <div class="az-slide">
-          <div class="az-review-card">
-
-            <div class="az-customer-logo">
-              <img
-                src="Header.png"
-                alt="Logo SD Muhammadiyah 7 Surabaya"
-                loading="lazy">
-            </div>
-
-            <div class="az-stars" aria-label="5 dari 5 bintang">
-              ★★★★★
-            </div>
-
-            <div class="az-quote-icon">“</div>
-
-            <blockquote>
-              Terima kasih AZRATECH SOLUTION,
-              Instalasi CCTV dan Wifinya bagus,
-              rapi dan cepat. Biaya terjangkau.
-              Kasih diskon lagi ya 😂
-            </blockquote>
-
-            <div class="az-review-line"></div>
-
-            <h3>Ust. Achmad Zainuri Arif, M.Pd.</h3>
-
-            <p class="az-customer-position">
-              Kepala SD Muhammadiyah 7 Surabaya
-            </p>
-
-            <div class="az-verified">
-              <span>✓</span> Customer AZRATECH SOLUTION
-            </div>
-
-          </div>
-        </div>
-
-        <!-- TESTIMONI 2 : SD MUHAMMADIYAH 17 -->
-        <div class="az-slide">
-          <div class="az-review-card">
-
-            <div class="az-customer-logo">
-              <img
-                src="Screenshot_20261223-170521_Chrome.jpg"
-                alt="Logo SD Muhammadiyah 17 Surabaya"
-                loading="lazy">
-            </div>
-
-            <div class="az-stars" aria-label="5 dari 5 bintang">
-              ★★★★★
-            </div>
-
-            <div class="az-quote-icon">“</div>
-
-            <blockquote>
-              Alhamdulillah, saya selaku Kepala
-              SD Muhammadiyah 17 Surabaya sangat puas
-              dengan pelayanan dari AZRATECH SOLUTION.
-              Kalau ada masalah selalu siap untuk
-              memperbaiki. Sukses selalu
-              AZRATECH SOLUTION.
-            </blockquote>
-
-            <div class="az-review-line"></div>
-
-            <h3>Ust. A. Munhamir, M.Pd.</h3>
-
-            <p class="az-customer-position">
-              Kepala SD Muhammadiyah 17 Surabaya
-            </p>
-
-            <div class="az-verified">
-              <span>✓</span> Customer AZRATECH SOLUTION
-            </div>
-
-          </div>
-        </div>
-
-        <!-- DUPLIKAT 1 UNTUK LOOP TANPA TERPUTUS -->
-        <div class="az-slide" aria-hidden="true">
-          <div class="az-review-card">
-
-            <div class="az-customer-logo">
-              <img
-                src="Header.png"
-                alt="">
-            </div>
-
-            <div class="az-stars">★★★★★</div>
-            <div class="az-quote-icon">“</div>
-
-            <blockquote>
-              Terima kasih AZRATECH SOLUTION,
-              Instalasi CCTV dan Wifinya bagus,
-              rapi dan cepat. Biaya terjangkau.
-              Kasih diskon lagi ya 😂
-            </blockquote>
-
-            <div class="az-review-line"></div>
-
-            <h3>Ust. Achmad Zainuri Arif, M.Pd.</h3>
-
-            <p class="az-customer-position">
-              Kepala SD Muhammadiyah 7 Surabaya
-            </p>
-
-            <div class="az-verified">
-              <span>✓</span> Customer AZRATECH SOLUTION
-            </div>
-
-          </div>
-        </div>
-
-        <!-- DUPLIKAT 2 UNTUK LOOP TANPA TERPUTUS -->
-        <div class="az-slide" aria-hidden="true">
-          <div class="az-review-card">
-
-            <div class="az-customer-logo">
-              <img
-                src="Screenshot_20261223-170521_Chrome.jpg"
-                alt="">
-            </div>
-
-            <div class="az-stars">★★★★★</div>
-            <div class="az-quote-icon">“</div>
-
-            <blockquote>
-              Alhamdulillah, saya selaku Kepala
-              SD Muhammadiyah 17 Surabaya sangat puas
-              dengan pelayanan dari AZRATECH SOLUTION.
-              Kalau ada masalah selalu siap untuk
-              memperbaiki. Sukses selalu
-              AZRATECH SOLUTION.
-            </blockquote>
-
-            <div class="az-review-line"></div>
-
-            <h3>Ust. A. Munhamir, M.Pd.</h3>
-
-            <p class="az-customer-position">
-              Kepala SD Muhammadiyah 17 Surabaya
-            </p>
-
-            <div class="az-verified">
-              <span>✓</span> Customer AZRATECH SOLUTION
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <div class="az-bottom-text">
-      <strong>Kepercayaan Anda, Prioritas Kami.</strong>
-
-      <p>
-        Terima kasih telah mempercayakan kebutuhan
-        teknologi dan keamanan kepada AZRATECH SOLUTION.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-<style>
-/* =========================
-   SECTION TESTIMONI
-========================= */
-
-.az-testimonial,
-.az-testimonial * {
+.az-reviews,
+.az-reviews * {
   box-sizing: border-box;
 }
 
-.az-testimonial {
-  padding: 75px 20px;
-  background: linear-gradient(
-    180deg, #f4f9ff, #ffffff
-  );
+.az-reviews {
+  padding: 65px 16px;
+  background: linear-gradient(#f4f9ff, #fff);
   font-family: Arial, sans-serif;
-  overflow: hidden;
 }
 
-.az-testimonial-container {
+.az-reviews-inner {
   max-width: 850px;
   margin: 0 auto;
 }
 
-/* HEADING */
-
-.az-testimonial-heading {
+.az-reviews-heading,
+.az-reviews-bottom {
   text-align: center;
-  margin-bottom: 35px;
 }
 
-.az-label {
+.az-reviews-heading span {
   color: #0789df;
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 3px;
 }
 
-.az-testimonial-heading h2 {
+.az-reviews-heading h2 {
   color: #082653;
   font-size: 34px;
   margin: 12px 0;
 }
 
-.az-testimonial-heading p {
+.az-reviews-heading p,
+.az-reviews-bottom p {
   color: #64748b;
   line-height: 1.7;
 }
 
-/* CAROUSEL */
-
-.az-carousel-window {
-  overflow: hidden;
+.az-reviews-window {
   width: 100%;
+  overflow: hidden;
+  margin: 25px 0;
   padding: 12px 0;
-  border-radius: 20px;
 }
 
-.az-carousel-track {
+.az-reviews-track {
   display: flex;
+  width: 100%;
   align-items: stretch;
-  width: 400%;
-  animation: azInfiniteSlide 20s infinite;
-  will-change: transform;
+  animation: azReviewsLoop 12s ease-in-out infinite;
 }
 
-.az-slide {
-  flex: 0 0 25%;
-  width: 25%;
-  padding: 0 12px;
+.az-reviews-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  padding: 0 10px;
   display: flex;
 }
 
-@keyframes azInfiniteSlide {
-  0%, 20% {
+@keyframes azReviewsLoop {
+  0%, 40% {
     transform: translateX(0);
   }
-
-  25%, 45% {
-    transform: translateX(-25%);
-  }
-
-  50%, 70% {
-    transform: translateX(-50%);
-  }
-
-  75%, 95% {
-    transform: translateX(-75%);
-  }
-
-  100% {
+  50%, 90% {
     transform: translateX(-100%);
   }
+  100% {
+    transform: translateX(-200%);
+  }
 }
 
-/* BERHENTI SAAT KURSOR DIARAHKAN */
-
-.az-carousel-window:hover .az-carousel-track {
-  animation-play-state: paused;
-}
-
-/* REVIEW CARD */
-
-.az-review-card {
+.az-reviews-card {
   width: 100%;
-  background: #ffffff;
-  border: 1px solid #e1ebf5;
-  border-top: 4px solid #0789df;
-  border-radius: 18px;
-  padding: 35px 30px;
-  text-align: center;
-  box-shadow: 0 8px 22px rgba(0,40,90,.09);
-
   display: flex;
   flex-direction: column;
   align-items: center;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e1ebf5;
+  border-top: 4px solid #0789df;
+  border-radius: 18px;
+  padding: 30px 22px;
+  box-shadow: 0 8px 22px rgba(0,40,90,.09);
 }
 
-/* LOGO CUSTOMER */
-
-.az-customer-logo {
-  margin: 0 auto 12px;
+.az-reviews-logo {
   width: 150px;
   height: 155px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.az-customer-logo img {
-  width: 100%;
-  height: 100%;
   object-fit: contain;
 }
 
-/* BINTANG */
-
-.az-stars {
+.az-reviews-stars {
   color: #f5b400;
   font-size: 25px;
   letter-spacing: 5px;
-  margin: 10px 0;
+  margin: 12px 0;
 }
 
-/* TANDA PETIK */
-
-.az-quote-icon {
-  color: #0789df;
-  font-family: Georgia, serif;
-  font-size: 65px;
-  line-height: 1;
-  height: 48px;
-}
-
-/* ISI ULASAN */
-
-.az-review-card blockquote {
-  max-width: 650px;
-  margin: 10px auto 22px;
+.az-reviews-card blockquote {
   color: #24364b;
   font-size: 19px;
-  line-height: 1.8;
   font-style: italic;
+  line-height: 1.7;
+  margin: 10px auto 20px;
 }
 
-.az-review-line {
+.az-reviews-line {
   width: 65px;
   height: 3px;
   background: #08bce9;
-  margin: auto auto 15px;
   border-radius: 5px;
+  margin: auto auto 12px;
 }
 
-/* NAMA DAN JABATAN */
-
-.az-review-card h3 {
+.az-reviews-card h3 {
   color: #092b59;
   font-size: 18px;
   margin: 8px 0;
 }
 
-.az-customer-position {
+.az-reviews-card p {
   color: #64748b;
   font-size: 14px;
   margin: 4px 0;
 }
 
-/* CUSTOMER BADGE */
-
-.az-verified {
-  display: inline-block;
-  margin-top: 15px;
-  padding: 8px 15px;
+.az-reviews-badge {
   background: #eaf6ff;
   color: #0878c9;
   border-radius: 30px;
+  padding: 8px 15px;
+  margin-top: 15px;
   font-size: 12px;
   font-weight: bold;
 }
 
-.az-verified span {
-  margin-right: 4px;
-}
-
-/* FOOTER TESTIMONI */
-
-.az-bottom-text {
-  text-align: center;
-  margin-top: 25px;
+.az-reviews-bottom {
   color: #092b59;
+  margin-top: 25px;
 }
-
-.az-bottom-text strong {
-  font-size: 19px;
-}
-
-.az-bottom-text p {
-  color: #64748b;
-  font-size: 14px;
-  line-height: 1.7;
-}
-
-/* TAMPILAN HP */
 
 @media (max-width: 600px) {
-
-  .az-testimonial {
-    padding: 50px 12px;
-  }
-
-  .az-testimonial-heading h2 {
+  .az-reviews-heading h2 {
     font-size: 27px;
   }
-
-  .az-slide {
-    padding: 0 6px;
+  .az-reviews-card {
+    padding: 24px 15px;
   }
-
-  .az-review-card {
-    padding: 25px 17px;
+  .az-reviews-slide {
+    padding: 0 5px;
   }
-
-  .az-review-card blockquote {
-    font-size: 16px;
-    line-height: 1.7;
-  }
-
-  .az-customer-logo {
+  .az-reviews-logo {
     width: 120px;
     height: 125px;
   }
-
-  .az-review-card h3 {
+  .az-reviews-card blockquote {
     font-size: 16px;
-  }
-
-  .az-stars {
-    font-size: 22px;
   }
 }
 
-/* AKSESIBILITAS: PENGGUNA YANG MENGURANGI ANIMASI */
-
+/* Tampilkan kedua ulasan tanpa gerakan
+   jika perangkat mengaktifkan Reduce Motion. */
 @media (prefers-reduced-motion: reduce) {
-
-  .az-carousel-track {
+  .az-reviews-track {
     animation: none;
-    width: 100%;
     flex-direction: column;
+    gap: 16px;
   }
-
-  .az-slide {
-    width: 100%;
-    flex: auto;
-    padding: 8px;
-  }
-
-  .az-slide[aria-hidden="true"] {
+  .az-reviews-slide[aria-hidden="true"] {
     display: none;
   }
 }
@@ -800,74 +465,5 @@
   }
 }
     </style>
-    <!-- PERBAIKAN ANIMASI TESTIMONI AZRATECH -->
-<style>
-#testimoni .az-carousel-window {
-  overflow: hidden;
-  width: 100%;
-}
-
-#testimoni .az-carousel-track {
-  display: flex;
-  width: 400%;
-  animation: azGeserBaru 16s linear infinite !important;
-  animation-play-state: running !important;
-  will-change: transform;
-}
-
-#testimoni .az-slide {
-  flex: 0 0 25%;
-  width: 25%;
-  display: flex;
-  box-sizing: border-box;
-}
-
-#testimoni .az-review-card {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-#testimoni .az-review-line {
-  margin: auto auto 15px;
-}
-
-@keyframes azGeserBaru {
-  0%, 40% {
-    transform: translateX(0);
-  }
-
-  50%, 90% {
-    transform: translateX(-25%);
-  }
-
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-@media (max-width: 600px) {
-  #testimoni .az-slide {
-    padding: 0 6px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  #testimoni .az-carousel-track {
-    animation: none !important;
-    width: 100%;
-    flex-direction: column;
-  }
-
-  #testimoni .az-slide {
-    width: 100%;
-    flex: auto;
-  }
-
-  #testimoni .az-slide[aria-hidden="true"] {
-    display: none;
-  }
-}
-  </style>
+   
 </body></html>
