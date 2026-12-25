@@ -1,5 +1,52 @@
 <!DOCTYPE html>
 <html lang="id">
+  <style>
+/* AZRATECH - BACK TO TOP */
+#az-back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 85px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(25,210,242,.7);
+  border-radius: 50%;
+  background: linear-gradient(135deg,#087bdf,#19d2f2);
+  color: #ffffff;
+  font-size: 27px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 29;
+  opacity: .20;
+  transition: opacity .3s ease,
+              box-shadow .3s ease,
+              transform .3s ease;
+}
+
+#az-back-to-top:hover,
+#az-back-to-top:focus-visible {
+  opacity: 1 !important;
+  transform: translateY(-3px);
+  box-shadow: 0 0 22px rgba(25,210,242,.7);
+}
+
+#az-back-to-top:focus-visible {
+  outline: 3px solid #19d2f2;
+  outline-offset: 3px;
+}
+
+@media (max-width: 560px) {
+  #az-back-to-top {
+    right: 14px;
+    bottom: 75px;
+    width: 43px;
+    height: 43px;
+    font-size: 24px;
+  }
+}
+</style>
 <head>
 <!-- Google Analytics 4 - AZRATECH -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-886WCWLP42"></script>
@@ -498,5 +545,58 @@
   }
 }
     </style>
-   
+<!-- AZRATECH BACK TO TOP -->
+<button
+  id="az-back-to-top"
+  type="button"
+  aria-label="Kembali ke atas"
+  title="Kembali ke atas">
+  ↑
+</button>
+
+<script>
+(function () {
+  const tombol = document.getElementById('az-back-to-top');
+
+  function updateTombol() {
+    const posisi = window.scrollY;
+
+    const tinggiHalaman =
+      document.documentElement.scrollHeight -
+      window.innerHeight;
+
+    const progress = tinggiHalaman > 0
+      ? Math.min(1, Math.max(0, posisi / tinggiHalaman))
+      : 0;
+
+    // Samar di atas, terang di bawah
+    tombol.style.opacity = 0.20 + (0.80 * progress);
+
+    tombol.style.boxShadow =
+      `0 0 ${5 + 22 * progress}px
+       rgba(25,210,242,${0.10 + 0.65 * progress})`;
+  }
+
+  tombol.addEventListener('click', function () {
+    const reduceMotion = window.matchMedia(
+      '(prefers-reduced-motion: reduce)'
+    ).matches;
+
+    window.scrollTo({
+      top: 0,
+      behavior: reduceMotion ? 'instant' : 'smooth'
+    });
+  });
+
+  window.addEventListener('scroll', updateTombol, {
+    passive: true
+  });
+
+  window.addEventListener('resize', updateTombol);
+
+  window.addEventListener('load', updateTombol);
+
+  updateTombol();
+})();
+</script>   
 </body></html>
