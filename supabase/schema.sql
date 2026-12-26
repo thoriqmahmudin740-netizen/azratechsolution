@@ -73,38 +73,38 @@ for delete to authenticated using (
 -- Bucket publik: URL foto dapat ditampilkan pada website.
 -- Operasi tulis tetap hanya untuk admin. Jangan izinkan anon upload.
 insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
-values ('berita-images', 'berita-images', true, 5242880, array['image/jpeg','image/png','image/webp','image/gif'])
+values ('foto-berita', 'foto-berita', true, 5242880, array['image/jpeg','image/png','image/webp','image/gif'])
 on conflict (id) do update set public = true, file_size_limit = 5242880,
   allowed_mime_types = array['image/jpeg','image/png','image/webp','image/gif'];
 
-drop policy if exists "admins upload news images" on storage.objects;
-create policy "admins upload news images" on storage.objects
+drop policy if exists "foto-berita" on storage.objects;
+create policy "foto-berita" on storage.objects
 for insert to authenticated with check (
-  bucket_id = 'berita-images'
+  bucket_id = 'foto-berita'
   and exists (select 1 from public.admins a where a.user_id = (select auth.uid()))
 );
 
-drop policy if exists "admins read image object records" on storage.objects;
-create policy "admins read image object records" on storage.objects
+drop policy if exists "foto-berita" on storage.objects;
+create policy "foto-berita" on storage.objects
 for select to authenticated using (
-  bucket_id = 'berita-images'
+  bucket_id = 'foto-berita'
   and exists (select 1 from public.admins a where a.user_id = (select auth.uid()))
 );
 
-drop policy if exists "admins update news images" on storage.objects;
-create policy "admins update news images" on storage.objects
+drop policy if exists "foto-berita" on storage.objects;
+create policy "foto-berita" on storage.objects
 for update to authenticated using (
-  bucket_id = 'berita-images'
+  bucket_id = 'foto-berita'
   and exists (select 1 from public.admins a where a.user_id = (select auth.uid()))
 ) with check (
-  bucket_id = 'berita-images'
+  bucket_id = 'foto-berita'
   and exists (select 1 from public.admins a where a.user_id = (select auth.uid()))
 );
 
-drop policy if exists "admins delete news images" on storage.objects;
-create policy "admins delete news images" on storage.objects
+drop policy if exists "foto-berita" on storage.objects;
+create policy "foto-berita" on storage.objects
 for delete to authenticated using (
-  bucket_id = 'berita-images'
+  bucket_id = 'foto-berita'
   and exists (select 1 from public.admins a where a.user_id = (select auth.uid()))
 );
 
