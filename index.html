@@ -844,7 +844,7 @@
 
     const category = document.createElement('span');
     category.className = 'az-news-category';
-    category.textContent = safeText(news.katergori || 'Informasi');
+    category.textContent = safeText(news.kategori || 'Informasi');
 
     const title = document.createElement('h3');
     title.textContent = safeText(news.judul);
@@ -880,7 +880,7 @@
 
     const category = document.createElement('span');
     category.className = 'az-news-category';
-    category.textContent = safeText(news.katergori || 'Informasi');
+    category.textContent = safeText(news.kategori || 'Informasi');
 
     const title = document.createElement('h1');
     title.className = 'az-news-article-title';
@@ -941,7 +941,7 @@
     const { data, error } = await supabaseClient
       .from('berita')
       .select(
-        'id,judul,slug,katergori,ringkasan,isi,gambar_url,penulis,published_at'
+        'id,judul,slug,kategori,ringkasan,isi,gambar_url,penulis,published_at'
       )
       .eq('status', 'published')
       .order('published_at', { ascending: false });
