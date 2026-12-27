@@ -178,6 +178,184 @@
     <section class="process" id="proses"><div class="container"><div class="section-head"><span class="kicker">Mudah dan terarah</span><h2>Mulai dari Konsultasi</h2><p>Alur sederhana agar kebutuhan Anda dapat dipahami sebelum solusi ditentukan.</p></div><div class="steps"><article class="step"><span class="step-num">01 / KONSULTASI</span><h3>Ceritakan Kebutuhan</h3><p>Sampaikan kebutuhan, kondisi lokasi, dan kendala yang ingin diselesaikan.</p></article><article class="step"><span class="step-num">02 / PERENCANAAN</span><h3>Tentukan Solusi</h3><p>Diskusikan pilihan solusi dan ruang lingkup pekerjaan yang sesuai.</p></article><article class="step"><span class="step-num">03 / PELAKSANAAN</span><h3>Dukungan Layanan</h3><p>Lanjutkan ke tahap pengerjaan dan dukungan teknis sesuai kesepakatan.</p></article></div></div></section>
     <section class="contact" id="kontak"><div class="container"><div class="contact-box"><div><h2>Siap meningkatkan keamanan<br>dan sistem teknologi Anda?</h2><p>Hubungi AZRATECH untuk konsultasi awal melalui WhatsApp.</p></div><a class="btn" href="https://wa.me/6289526428562?text=Halo%20AZRATECH%2C%20saya%20ingin%20konsultasi." target="_blank" rel="noopener">☏ &nbsp; 0895-2642-8562</a></div></div></section>
   </main>
+
+<!-- AZRATECH INFORMASI TEKNOLOGI -->
+<section id="informasi-teknologi" class="az-news-section">
+  <div class="az-news-container">
+    <div class="az-news-heading">
+      <span class="az-news-label">AZRATECH INSIGHT</span>
+      <h2>Informasi Teknologi</h2>
+      <p>
+        Informasi terbaru seputar CCTV, jaringan WiFi,
+        komputer, access control, dan perkembangan teknologi IT.
+      </p>
+    </div>
+
+    <div id="azNewsList" class="az-news-grid">
+      <p class="az-news-loading">Memuat informasi teknologi...</p>
+    </div>
+
+    <div id="azNewsDetail" class="az-news-detail" hidden>
+      <button type="button" id="azNewsBack" class="az-news-back">
+        ← Kembali ke daftar berita
+      </button>
+      <div id="azNewsArticle"></div>
+    </div>
+
+    <p id="azNewsMessage" class="az-news-message"></p>
+  </div>
+</section>
+
+<style>
+.az-news-section {
+  padding: 75px 20px;
+  background: #f5f8fc;
+  scroll-margin-top: 90px;
+}
+.az-news-container {
+  max-width: 1150px;
+  margin: auto;
+}
+.az-news-heading {
+  text-align: center;
+  margin-bottom: 38px;
+}
+.az-news-label {
+  color: #079bd3;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+.az-news-heading h2 {
+  color: #102b50;
+  font-size: clamp(28px, 4vw, 38px);
+  margin: 10px 0;
+  font-weight: 800;
+}
+.az-news-heading p {
+  color: #65748b;
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.7;
+}
+.az-news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.az-news-card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 7px 25px rgba(15, 40, 75, .08);
+  transition: .25s;
+}
+.az-news-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(15, 40, 75, .13);
+}
+.az-news-image {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+  display: block;
+  background: #e4edf5;
+}
+.az-news-body {
+  padding: 21px;
+}
+.az-news-category {
+  display: inline-block;
+  background: #e5f6fc;
+  color: #0788bd;
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+.az-news-body h3 {
+  color: #102b50;
+  font-size: 19px;
+  line-height: 1.45;
+  margin: 13px 0 9px;
+}
+.az-news-date {
+  color: #8995a5;
+  font-size: 12px;
+}
+.az-news-excerpt {
+  color: #64748b;
+  line-height: 1.7;
+  font-size: 14px;
+  margin: 12px 0 17px;
+}
+.az-news-read {
+  border: 0;
+  background: transparent;
+  color: #078fc5;
+  font-weight: 800;
+  cursor: pointer;
+  padding: 0;
+}
+.az-news-loading,
+.az-news-message {
+  color: #65748b;
+  text-align: center;
+  grid-column: 1 / -1;
+  padding: 25px;
+}
+.az-news-detail {
+  background: white;
+  padding: clamp(20px, 4vw, 40px);
+  border-radius: 15px;
+  box-shadow: 0 7px 25px rgba(15, 40, 75, .08);
+}
+.az-news-back {
+  border: 0;
+  background: #e8f5fb;
+  color: #087fae;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+.az-news-article-image {
+  width: 100%;
+  max-height: 430px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 15px 0 25px;
+}
+.az-news-article-title {
+  color: #102b50;
+  font-size: clamp(25px, 4vw, 36px);
+  line-height: 1.35;
+}
+.az-news-article-content {
+  color: #40516a;
+  line-height: 1.9;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin-top: 25px;
+}
+@media (max-width: 850px) {
+  .az-news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 580px) {
+  .az-news-section {
+    padding: 55px 15px;
+  }
+  .az-news-grid {
+    grid-template-columns: 1fr;
+  }
+  .az-news-image {
+    height: 220px;
+  }
+}
+</style>
     
 <!-- AZRATECH CUSTOMER TESTIMONIAL -->
 <section class="az-reviews" id="testimoni">
@@ -605,5 +783,195 @@
 
   updateTombol();
 })();
-</script>   
+</script>  
+
+<!-- SUPABASE AZRATECH NEWS -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+(function () {
+  const SUPABASE_URL = 'https://rcdqidhzlkrzjiqsjlxd.supabase.co';
+
+  const SUPABASE_KEY = 'sb_publishable_QMImSzJureq11D9HDiCLzg_xlCbr-R7';
+
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+  );
+
+  const newsList = document.getElementById('azNewsList');
+  const newsDetail = document.getElementById('azNewsDetail');
+  const newsArticle = document.getElementById('azNewsArticle');
+  const newsMessage = document.getElementById('azNewsMessage');
+  const backButton = document.getElementById('azNewsBack');
+
+  let allNews = [];
+
+  function safeText(value) {
+    return value == null ? '' : String(value);
+  }
+
+  function formatDate(value) {
+    if (!value) return '';
+    return new Date(value).toLocaleDateString('id-ID', {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric'
+    });
+  }
+
+  function createNewsCard(news) {
+    const card = document.createElement('article');
+    card.className = 'az-news-card';
+
+    const img = document.createElement('img');
+    img.className = 'az-news-image';
+    img.alt = safeText(news.judul);
+    img.loading = 'lazy';
+
+    if (news.gambar_url) {
+      img.src = news.gambar_url;
+    } else {
+      img.hidden = true;
+    }
+
+    img.onerror = function () {
+      this.hidden = true;
+    };
+
+    const body = document.createElement('div');
+    body.className = 'az-news-body';
+
+    const category = document.createElement('span');
+    category.className = 'az-news-category';
+    category.textContent = safeText(news.katergori || 'Informasi');
+
+    const title = document.createElement('h3');
+    title.textContent = safeText(news.judul);
+
+    const date = document.createElement('div');
+    date.className = 'az-news-date';
+    date.textContent = formatDate(news.published_at);
+
+    const excerpt = document.createElement('p');
+    excerpt.className = 'az-news-excerpt';
+    excerpt.textContent = safeText(news.ringkasan);
+
+    const button = document.createElement('button');
+    button.className = 'az-news-read';
+    button.type = 'button';
+    button.textContent = 'Baca Selengkapnya →';
+    button.addEventListener('click', function () {
+      showArticle(news);
+    });
+
+    body.append(category, title, date, excerpt, button);
+    card.append(img, body);
+
+    return card;
+  }
+
+  function showArticle(news) {
+    newsList.hidden = true;
+    newsMessage.hidden = true;
+    newsDetail.hidden = false;
+
+    newsArticle.replaceChildren();
+
+    const category = document.createElement('span');
+    category.className = 'az-news-category';
+    category.textContent = safeText(news.katergori || 'Informasi');
+
+    const title = document.createElement('h1');
+    title.className = 'az-news-article-title';
+    title.textContent = safeText(news.judul);
+
+    const meta = document.createElement('p');
+    meta.className = 'az-news-date';
+    meta.textContent =
+      'Oleh ' + safeText(news.penulis || 'AZRATECH') +
+      ' • ' + formatDate(news.published_at);
+
+    newsArticle.append(category, title, meta);
+
+    if (news.gambar_url) {
+      const img = document.createElement('img');
+      img.className = 'az-news-article-image';
+      img.src = news.gambar_url;
+      img.alt = safeText(news.judul);
+      img.onerror = function () {
+        this.hidden = true;
+      };
+      newsArticle.append(img);
+    }
+
+    const content = document.createElement('div');
+    content.className = 'az-news-article-content';
+    content.textContent = safeText(news.isi);
+
+    newsArticle.append(content);
+
+    history.replaceState(
+      null,
+      '',
+      '#informasi-teknologi/' + encodeURIComponent(news.slug || news.id)
+    );
+
+    newsDetail.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  backButton.addEventListener('click', function () {
+    newsDetail.hidden = true;
+    newsList.hidden = false;
+    newsMessage.hidden = false;
+    newsMessage.textContent = '';
+    history.replaceState(null, '', '#informasi-teknologi');
+    document.getElementById('informasi-teknologi')
+      .scrollIntoView({ behavior: 'smooth' });
+  });
+
+  async function loadNews() {
+    newsList.replaceChildren();
+
+    const loading = document.createElement('p');
+    loading.className = 'az-news-loading';
+    loading.textContent = 'Memuat informasi teknologi...';
+    newsList.append(loading);
+
+    const { data, error } = await supabaseClient
+      .from('berita')
+      .select(
+        'id,judul,slug,katergori,ringkasan,isi,gambar_url,penulis,published_at'
+      )
+      .eq('status', 'published')
+      .order('published_at', { ascending: false });
+
+    if (error) {
+      console.error('Gagal mengambil berita:', error);
+      newsList.replaceChildren();
+      newsMessage.textContent =
+        'Informasi teknologi belum dapat dimuat. Silakan coba beberapa saat lagi.';
+      return;
+    }
+
+    allNews = data || [];
+    newsList.replaceChildren();
+
+    if (allNews.length === 0) {
+      newsMessage.textContent =
+        'Belum ada artikel yang diterbitkan. Nantikan informasi terbaru dari AZRATECH.';
+      return;
+    }
+
+    newsMessage.textContent = '';
+
+    allNews.forEach(function (news) {
+      newsList.append(createNewsCard(news));
+    });
+  }
+
+  loadNews();
+})();
+</script>
+    
 </body></html>
